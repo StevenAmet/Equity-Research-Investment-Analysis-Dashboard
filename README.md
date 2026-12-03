@@ -1,4 +1,4 @@
-# 📈 Equity Research & Investment Analysis Terminal — V2.1
+# 📈 Equity Research & Investment Analysis Terminal
 
 An independent Python and Streamlit research prototype for **fundamental equity analysis, corporate valuation and investment thesis development**.
 
