@@ -1,4 +1,4 @@
-# 📈 Equity Research & Investment Analysis Terminal — V2.1
+# 📈 Equity Research & Investment Analysis Terminal — Steven Amet
 
 🔗 **Live dashboard:** [Equity Research & Investment Analysis Terminal](https://equity-research-investment-analysis-dashboard-sa.streamlit.app/)
 
