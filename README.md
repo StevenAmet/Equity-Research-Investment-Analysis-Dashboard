@@ -1,4 +1,6 @@
-# 📈 Equity Research & Investment Analysis Terminal
+# 📈 Equity Research & Investment Analysis Terminal — V2.1
+
+🔗 **Live dashboard:** [Equity Research & Investment Analysis Terminal](https://equity-research-investment-analysis-dashboard-sa.streamlit.app/)
 
 An independent Python and Streamlit research prototype for **fundamental equity analysis, corporate valuation and investment thesis development**.
 
